@@ -617,10 +617,11 @@ which ssh
 
 - uname
 ```bash
-# 查看系统内核信息
-uname [-r]
-# 查看系统详细信息
-uname -a # cat /etc/os-release 或。more /etc/*release*
+# 查看操作系统的详细信息
+uname -a # 示例：Darwin mudong.local 22.1.0 Darwin Kernel Version 22.1.0: Sun Oct  9 20:14:54 PDT 2022; root:xnu-8792.41.9~2/RELEASE_X86_64 x86_64，分别表示系统内核名称、主机名、内核版本号、内核版本详细描述（构建时间、用户标识、构建版本标识）、硬件处理器
+
+# 只查看硬件处理器信息
+uname -m # 输出arm64，表示出自Apple；输出x86_64，表示出自Intel
 ```
 
 - locale/localectl
